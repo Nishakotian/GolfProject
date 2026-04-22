@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Register</title>
+<style>
+body { font-family: Arial; background:#f4f6f9; text-align:center; }
+.box { background:white; padding:20px; width:300px; margin:80px auto; border-radius:10px; box-shadow:0 0 10px gray; }
+input, select, button { width:90%; padding:10px; margin:10px; }
+button { background:green; color:white; border:none; border-radius:5px; }
+</style>
+</head>
+
+<body>
+<div class="box">
+<h2>Register</h2>
+
+<form method="post">
+
+  <input name="name" placeholder="Name"><br>
+  <input name="email" placeholder="Email"><br>
+  <input name="password" type="password" placeholder="Password"><br>
+
+  <select name="plan">
+    <option value="monthly">Monthly Plan</option>
+    <option value="yearly">Yearly Plan</option>
+  </select>
+
+  <select name="charity">
+    <option>Education Fund</option>
+    <option>Health Support</option>
+    <option>Animal Care</option>
+  </select>
+
+  <select name="payment">
+    <option value="Paid">Payment: Paid</option>
+    <option value="Pending">Payment: Pending</option>
+  </select>
+
+  <button>Register</button>
+
+</form>
+</div>
+</body>
+</html>

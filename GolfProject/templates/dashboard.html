@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<style>
+body { font-family: Arial; background:#eef2f7; text-align:center; }
+.box { background:white; padding:20px; width:400px; margin:50px auto; border-radius:10px; box-shadow:0 0 10px gray; }
+input, button { padding:10px; margin:10px; }
+button { background:#28a745; color:white; border:none; border-radius:5px; }
+ul { list-style:none; padding:0; }
+li { background:#ddd; margin:5px; padding:8px; border-radius:5px; }
+</style>
+</head>
+
+<body>
+<div class="box">
+
+<!-- ✅ UPDATED TOP SECTION -->
+<h2>Welcome {{ name }}</h2>
+<h4>Email: {{ email }}</h4>
+<h4>Subscription Plan: {{ plan }}</h4>
+<h4>Payment Status: {{ payment }}</h4>
+<h4>Selected Charity: {{ charity }}</h4>
+<h4>Monthly Draw System Active</h4>
+
+<hr>
+
+<h3>Your Scores</h3>
+<ul>
+{% for s in scores %}
+  <li>{{ s[0] }}</li>
+{% endfor %}
+</ul>
+
+<form method="post">
+  <input name="score" placeholder="Enter score">
+  <button>Add Score</button>
+</form>
+
+<br>
+<a href="/draw"><button>Run Draw</button></a>
+
+<br><br>
+<a href="/logout"><button>Logout</button></a>
+
+</div>
+</body>
+</html>
